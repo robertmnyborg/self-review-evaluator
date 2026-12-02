@@ -41,6 +41,8 @@ Requirements: Claude Code.
 
 The skill pauses for you after inputs, after the probing questions, and before the plan.
 
+**It's working if:** every rating above "Not Evidenced" points to a quote from the review or from your answer to a probe, and the person reading it finds the rating fair rather than flattering.
+
 **Use it:** "evaluate my self-review", "assess my level", "gap analysis on my review", "am I ready for promotion".
 
 ## The example ladder
