@@ -1,6 +1,6 @@
 ---
 name: self-review-evaluator
-description: Evaluate an employee self-review against a leveling framework (career ladder) the user supplies, producing a calibrated per-dimension rating, a gap analysis to the next level, probing questions, and a development plan. Use when asked to "evaluate my self-review", "assess my level", "gap analysis on my review", "am I ready for promotion", or to check a self-review against a career ladder.
+description: Evaluate an employee self-review against a leveling framework (career ladder) the user supplies, producing a calibrated per-dimension rating, a gap analysis to the next level, probing questions, and a development plan. Use when asked to "evaluate my self-review", "assess my level", "gap analysis on my review", "am I ready for promotion", "walk me through the senior PM ambiguity dimension", or to check a self-review or a few work examples against a career ladder.
 ---
 
 # Self-Review Evaluator
@@ -31,6 +31,8 @@ Ask for, in one message:
 **If the user has no framework**, say so plainly and offer `references/example-ladder.md`, a generic five-level individual-contributor ladder. Label every output built on it "rated against a generic example ladder, not your company's framework," because the result is only as meaningful as the ladder.
 
 **Load the framework before rating.** Identify the current level and the next level. Extract the framework's dimensions (it may call them competencies, axes, pillars, or areas) and use exactly those, in the framework's words. Don't import dimensions from the example ladder or anywhere else. If the framework has no next level (top of ladder), assess at-level depth only and say so. If the framework can't be read, say so and stop; do not rate from general knowledge.
+
+**Product managers:** also read `references/pm-calibration-lenses.md`. It turns common PM dimensions into observable evidence, mid / senior / staff ladders, and probing questions. The user's framework stays the rubric; the lenses sharpen how you read evidence and what you probe. Its last section is a shorter flow for studying one dimension at a time with 2-3 work examples, used instead of the full review when that is what the user asks for.
 
 ## Ratings
 

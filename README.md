@@ -45,6 +45,12 @@ The skill pauses for you after inputs, after the probing questions, and before t
 
 **Use it:** "evaluate my self-review", "assess my level", "gap analysis on my review", "am I ready for promotion".
 
+## Product managers: calibration lenses and one-dimension study
+
+`skills/self-review-evaluator/references/pm-calibration-lenses.md` adds, for PMs, a mid / senior / staff ladder per dimension (ambiguity, business impact, execution, communication, mentorship and process, innovation, scope), the signals that separate each level, and probing questions. Your framework stays the rubric.
+
+It also adds a study mode: name one dimension and bring 2-3 examples from your work, e.g. "walk me through the senior PM ambiguity dimension with these examples." The skill quotes your framework for your level and the next, rates each example, marks next-level evidence point by point, and names one thing to do in the next two weeks.
+
 ## The example ladder
 
 `skills/self-review-evaluator/references/example-ladder.md` is a generic five-level individual-contributor ladder with five dimensions (scope, impact, craft, execution, influence). It was written for this skill from general industry practice and is not any company's framework. Results against it are labeled as such. Use your real ladder whenever you have one.
