@@ -49,7 +49,7 @@ The skill pauses for you after inputs, after the probing questions, and before t
 
 `skills/self-review-evaluator/references/pm-calibration-lenses.md` adds, for PMs, a mid / senior / staff ladder per dimension (ambiguity, business impact, execution, communication, mentorship and process, innovation, scope), the signals that separate each level, and probing questions. Your framework stays the rubric.
 
-It also adds a study mode: name one dimension and bring 2-3 examples from your work, e.g. "walk me through the senior PM ambiguity dimension with these examples." The skill quotes your framework for your level and the next, rates each example, marks next-level evidence point by point, and names one thing to do in the next two weeks.
+It also adds a study mode: name one dimension and bring 2-3 examples from your work, e.g. "walk me through the senior PM ambiguity dimension with these examples." If your examples are thin, it first interviews you one question at a time (what was already decided, what you decided, who you brought along, what changed) and writes each example up for you to correct. Then it quotes your framework for your level and the next, rates each example, marks next-level evidence point by point, and names one thing to do in the next two weeks.
 
 ## The example ladder
 
