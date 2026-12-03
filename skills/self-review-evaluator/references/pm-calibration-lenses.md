@@ -95,5 +95,5 @@ When someone wants to understand a single dimension rather than rate a full revi
 
 1. Quote the user's framework language for that dimension at their current level and the next.
 2. Show the lens table row for both levels in plain words.
-3. Ask for 2-3 real examples from their own work. Rate each against their current level, then mark next-level evidence separately per next-level bullet (Evidenced / Partial / Not Evidenced), with the usual no-credit-without-evidence rule.
+3. Use the examples they already gave; ask for 2-3 real examples from their own work only if they gave none. Rate each against their current level, then mark next-level evidence separately per next-level bullet (Evidenced / Partial / Not Evidenced), with the usual no-credit-without-evidence rule.
 4. Name one concrete thing to do in the next two weeks that would produce next-level evidence.

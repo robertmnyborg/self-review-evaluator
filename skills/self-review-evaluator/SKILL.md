@@ -19,6 +19,8 @@ The failure mode of this assessment is **rating inflation**: being generous, inf
 
 A self-review that genuinely shows little will produce a mostly "Not Evidenced" map. That is a *true* result, and the probing phase exists to fix under-documentation without inflating.
 
+**One-dimension study (PMs):** if the user wants to study a single dimension with a few work examples instead of a full self-review, skip the Inputs and Flow sections below and use the study flow at the end of `references/pm-calibration-lenses.md`. The calibration discipline still applies.
+
 ## Inputs
 
 Ask for, in one message:
