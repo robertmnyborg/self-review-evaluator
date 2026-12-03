@@ -99,7 +99,7 @@ Most people describe work as a task list ("built the dashboard, shipped in 3 wee
 4. **Result:** "What changed, in numbers if you have them? What would have happened without you?"
 5. **Next time:** "What would you do differently?"
 
-Skip a question the user already answered. Then write the example as 4-6 plain sentences in the same order, show it, and ask the user to correct anything wrong before rating. Never add facts, numbers or scope they did not give; a gap stays a gap and becomes a probe.
+Skip a question the user already answered. Don't build an outcome they haven't stated into a question (not "once the team agreed..." if they never said it did). Then write the example as 4-6 plain sentences in the same order, show it, and ask the user to correct anything wrong before rating. Never add facts, numbers or scope they did not give; a gap stays a gap and becomes a probe.
 
 ## Using the lenses to study one dimension
 
