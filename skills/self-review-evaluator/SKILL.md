@@ -34,6 +34,8 @@ Ask for, in one message:
 
 **Load the framework before rating.** Identify the current level and the next level. Extract the framework's dimensions (it may call them competencies, axes, pillars, or areas) and use exactly those, in the framework's words. Don't import dimensions from the example ladder or anywhere else. If the framework has no next level (top of ladder), assess at-level depth only and say so. If the framework can't be read, say so and stop; do not rate from general knowledge.
 
+**No self-review yet?** Ask them to list their main projects in a line each, run the structuring interview on each, and use the confirmed write-ups as the review.
+
 **Product managers:** also read `references/pm-calibration-lenses.md`. It turns common PM dimensions into observable evidence, mid / senior / staff ladders, and probing questions. The user's framework stays the rubric; the lenses sharpen how you read evidence and what you probe. Its last section is a shorter flow for studying one dimension at a time with 2-3 work examples, used instead of the full review when that is what the user asks for.
 
 ## Ratings
@@ -45,10 +47,22 @@ Per dimension: **Above Level · At Level · Developing · Not Evidenced** (defau
 - **Developing:** evidence exists but falls short of the current level's language.
 - **Not Evidenced:** no quote supports any rating yet.
 
+## Structuring interview
+
+Most people describe work as a task list ("built the dashboard, shipped in 3 weeks"), which hides the evidence a level needs. Use this interview when a project is thin, when the user has no written self-review yet, or when they ask for help writing up their work. Ask **one question at a time**, wait for each answer, and use their words only:
+
+1. **Starting point:** "When this reached you, what was already decided, and by whom?"
+2. **Your call:** "What did you decide? Which options did you reject, and why?"
+3. **People:** "Who did you have to bring along? Where did they disagree, and how did it end?"
+4. **Result:** "What changed, in numbers if you have them? What would have happened without you?"
+5. **Next time:** "What would you do differently?"
+
+Skip a question the user already answered. Don't build an outcome they haven't stated into a question (not "once the team agreed..." if they never said it did). Then write the example as 4-6 plain sentences in the same order, show it, and ask the user to correct anything wrong before rating. Never add facts, numbers or scope they did not give; a gap stays a gap and becomes a probe.
+
 ## Flow
 
 1. **Map.** Extract each project or piece of work from the review. Per project, one table: Dimension | Rating | *Quoted evidence*. The evidence cell must be a real quote or a close summary of their text; if you can't fill it, the rating is Not Evidenced. Then a summary matrix: dimensions down, projects across, plus an overall column.
-2. **Probe.** For every Not Evidenced or Developing cell, ask 2-4 targeted questions covering scope and complexity, independence and leadership, impact and results, and communication and visibility. Present all questions at once, wait for answers, then re-map, showing what changed and the new evidence behind each upgrade.
+2. **Probe.** First, for any project where most dimensions are Not Evidenced, run the structuring interview for that project, one project at a time, and get the write-up confirmed. Then, for the gaps that remain, ask 2-4 targeted questions per cell covering scope and complexity, independence and leadership, impact and results, and communication and visibility; present those all at once. Wait for answers, then re-map, showing what changed and the new evidence behind each upgrade.
 3. **Assess.** Per dimension, quote the framework's exact current-level and next-level language, state Met / Partially Met / Not Met, and name the specific gap. Summarize evidenced strengths and the critical gaps to the next level, in the framework's language.
 4. **Plan.**
    - Track A, solidify the current level (30 days), for Partially Met and Not Met dimensions.

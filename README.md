@@ -35,7 +35,7 @@ Requirements: Claude Code.
 **How:**
 
 1. **Map.** Every project in the review gets a table of dimension, rating, and a quoted piece of evidence. No quote means "Not Evidenced," which is the default for every dimension.
-2. **Probe.** Every thin cell becomes 2-4 targeted questions. Only a concrete answer raises a rating; generosity never does.
+2. **Probe.** A project that shows almost nothing gets a short interview, one question at a time (what was already decided, what you decided, who you brought along, what changed, what you'd do differently), written up for you to correct. Remaining thin cells become 2-4 targeted questions. Only a concrete answer raises a rating; generosity never does. No written review yet? List your projects and the interview builds one.
 3. **Assess.** Per dimension, quote the framework's current-level and next-level language and state Met, Partially Met, or Not Met, with the specific gap.
 4. **Plan.** A 30-day track to solidify the current level, a 60-90 day track for the 2-3 biggest gaps, and rewrite suggestions that reframe work the person actually did.
 
